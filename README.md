@@ -1,11 +1,13 @@
   
   
   <h1 align="left">Hi there 👋, my name is Timur</h1>
-  <h3 align="left">I am frontend developer</h3>
-  <h3 align="left">Currently, I am focusing on studying algorithms, data structures, and design patterns.</h3>
+  <h3 align="left">I'm frontend developer</h3>
+  <h4 align="left">Currently, I'm focusing on studying algorithms, data structures and design patterns</h3>
   <!-- <img src="https://www.codewars.com/users/ortima/badges/large" /> -->
   
-  ![LeetCode Stats](https://leetcard.jacoblin.cool/ortima?theme=dark&font=JetBrains%20Mono)
+  <!-- ![LeetCode Stats](https://leetcard.jacoblin.cool/ortima?theme=dark&font=JetBrains%20Mono) -->
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ortima&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark" alt="ortima-stats" />
   
   <h2 align="left" id="tech-stack">🔥 Tech stack</h2>
   
@@ -345,11 +347,4 @@
       </td>
     </tr>
   </table>
-
-  <h2 align="left" id="contact">📞 Contact</h2>
-  
-  - :file_folder: &nbsp; **[GitHub](https://github.com/ortima)**
-  - :airplane: &nbsp;**[Telegram](https://t.me/t1mkaaa)**
-  - :mailbox: &nbsp; **[E-mail](mailto:account.net@mail.ru)**
-  ---
   
