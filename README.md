@@ -1,405 +1,396 @@
-<h1 align="left">Hi there 👋, my name is Timur</h1>
-<h3 align="left">I'm software engineer</h3>
-<h4 align="left">Currently, I'm focusing on studying algorithms, data structures and design patterns</h3>
-<!-- <img src="https://www.codewars.com/users/ortima/badges/large" /> -->
+<div align="center">
+  
+  # 👋 Hi, I'm Timur
+  
+  ### Software Engineer | Full-Stack Developer
+  
+  <p align="center">
+    <em>Passionate about building scalable applications and exploring new technologies</em>
+  </p>
+  
+  <p align="center">
+    <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
+    <a href="https://twitter.com/yourhandle"><img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+    <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  </p>
 
-<!-- ![LeetCode Stats](https://leetcard.jacoblin.cool/ortima?theme=dark&font=JetBrains%20Mono) -->
+</div>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=ortima&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark" alt="ortima-stats" />
+---
 
-<h2 align="left" id="tech-stack">🔥 Tech stack</h2>
+<div align="center">
+  
+  ## 📊 GitHub Stats
+  
+  <img height="180em" src="https://github-contributor-stats.vercel.app/api?username=ortima"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=ortima&layout=compact&langs_count=8&theme=react"/>
+  
+  ![ortima's GitHub Repository Contribution stats](https://github-contributor-stats.vercel.app/api?username=ortima)
+  
+</div>
 
-> General
+---
 
-<table width='100%'>
+## 🚀 About Me
+
+```typescript
+const timur = {
+    code: ["JavaScript", "TypeScript", "Go"],
+    focus: ["Algorithms", "Data Structures", "Design Patterns"],
+    currentlyLearning: ["System Design", "Microservices", "Cloud Architecture"],
+    architecture: ["Monorepo", "Microservices", "Event-Driven", "Serverless"],
+    challenge: "Building scalable applications that solve real-world problems"
+};
+```
+
+---
+
+## 💻 Tech Stack
+
+### 🌐 Core Languages
+
+<table width="100%">
   <tr>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" />
-      </a>
-      <br>JavaScript
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
+      <br><strong>JavaScript</strong>
     </td>
-      <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" />
-      </a>
-      <br>TypeScript
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" />
+      <br><strong>TypeScript</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="36" height="36" alt="Go" />
-      </a>
-      <br>Go
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="48" height="48" alt="Go" />
+      <br><strong>Go</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" width="36" height="36" alt="HTML5" />
-      </a>
-      <br>HTML5
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
+      <br><strong>HTML5</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg" width="36" height="36" alt="CSS3" />
-      </a>
-      <br>CSS3
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
+      <br><strong>CSS3</strong>
     </td>
   </tr>
 </table>
 
-> Frontend
+---
 
-<table width='100%'>
- <tr>
-      <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/react/react-original.svg" width="36" height="36" alt="React" />
-      </a>
-      <br>React
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://raw.githubusercontent.com/samfromaway/samfromaway/master/.github/images/nextjs.png" width="36" height="36" alt="Next.js" />
-      </a>
-      <br>Next JS
-    </td>
-   <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://preactjs.com/app-icon.png" width="36" height="36" alt="Preact" />
-      </a>
-      <br>Preact
-    </td>
-   <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/vuejs/vuejs-original.svg" width="36" height="36" alt="Vue.js" />
-      </a>
-      <br>Vue
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nuxtjs/nuxtjs-original.svg" width="36" height="36" alt="Nuxt.js" />
-      </a>
-      <br>Nuxt
-    </td>
- </tr>
-</table>
-
-> Communication
-
-<table width='100%'>
+<table width="100%">
   <tr>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg" width="36" height="36" alt="SocketIO" />
-      </a>
-      <br>Socket IO
+    <td width="50%" valign="top">
+
+### 🎨 Frontend Development
+
+#### Frameworks & Libraries
+<table>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="48" height="48" alt="React" />
+      <br><strong>React</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/GraphQL_Logo.svg/2048px-GraphQL_Logo.svg.png" width="36" height="36" alt="GraphQL" />
-      </a>
-      <br>GraphQL
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/samfromaway/samfromaway/master/.github/images/nextjs.png" width="48" height="48" alt="Next.js" />
+      <br><strong>Next.js</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="36" height="36" alt="REST API" />
-      </a>
-      <br>REST API
+    <td align="center" width="96">
+      <img src="https://preactjs.com/app-icon.png" width="48" height="48" alt="Preact" />
+      <br><strong>Preact</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="48" height="48" alt="Vue" />
+      <br><strong>Vue 3</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nuxtjs/nuxtjs-original.svg" width="48" height="48" alt="Nuxt" />
+      <br><strong>Nuxt 3</strong>
+    </td>
+    <td align="center" width="96">
     </td>
   </tr>
 </table>
 
-> Testing
-
-<table width='100%'>
+#### State Management
+<table>
   <tr>
-     <td align="center" width="110" height="90"> 
-      <a href="#tech-stack" >
-        <img src="https://brandeps.com/icon-download/J/Jest-icon-vector-02.svg" width="36" height="36" alt="Jest" />
-      </a>
-      <br>Jest
+    <td align="center" width="96">
+      <img src="https://cdn.worldvectorlogo.com/logos/redux.svg" width="48" height="48" alt="Redux" />
+      <br><strong>Redux TK</strong>
     </td>
-        <td align="center" width="110" height="90"> 
-      <a href="#tech-stack" >
-        <img src="https://brandeps.com/icon-download/S/Storybook-icon-vector-02.svg" width="36" height="36" alt="storybook" />
-      </a>
-      <br>Storybook
+    <td align="center" width="96">
+      <img src="https://pinia.vuejs.org/logo.svg" width="48" height="48" alt="Pinia" />
+      <br><strong>Pinia</strong>
     </td>
-    <td align="center" width="110" height="90"> 
-      <a href="#tech-stack">
-        <img src="https://brandeps.com/icon-download/C/Cypress-icon-vector-01.svg" width="36" height="36" alt="cypress" />
-      </a>
-      <br>Cypress
-    </td>
-    <td align="center" width="110" height="90"> 
-      <a href="#tech-stack">
-        <img src="https://playwright.dev/img/playwright-logo.svg" width="36" height="36" alt="playwright" />
-      </a>
-      <br>Playwright
-    </td>
-    <td align="center" width="110" height="90"> 
-      <a href="#tech-stack">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg" width="36" height="36" alt="Vitest" />
-      </a>
-      <br>Vitest
-    </td>
-  </tr> 
-</table>
-
-
-> State Management
-
-<table width='100%'>
-  <tr>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://cdn.worldvectorlogo.com/logos/redux.svg" width="36" height="36" alt="Redux Toolkit" />
-      </a>
-      <br>Redux Toolkit
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://tanstack.com/assets/splash-light-CHqMsyq8.png" width="36" height="36" alt="Tanstack Query" />
-      </a>
-      <br>Tanstack Query
-    </td>
-    <td align="center" width="110" height="90"> 
-      <a href="#tech-stack" >
-        <img src="https://brandeps.com/logo-download/A/Apollo-GraphQL-logo-vector-01.svg" width="36" height="36" alt="Apollo" />
-      </a>
-      <br>Apollo
-    </td>
-     <td align="center" width="110" height="90"> 
-      <a href="#tech-stack" >
-        <img src="https://brandeps.com/icon-download/M/Mobx-icon-vector-01.svg" width="36" height="36" alt="Mobx" />
-      </a>
-      <br>Mobx
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://pinia.vuejs.org/logo.svg" width="36" height="36" alt="Pinia" />
-      </a>
-      <br>Pinia
+    <td align="center" width="96">
+      <img src="https://brandeps.com/icon-download/M/Mobx-icon-vector-01.svg" width="48" height="48" alt="MobX" />
+      <br><strong>MobX</strong>
     </td>
   </tr>
   <tr>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://react-hook-form.com/images/logo/react-hook-form-logo-only.svg" width="36" height="36" alt="React Hook Form" />
-      </a>
-      <br>React Hook Form
+    <td align="center" width="96">
+      <img src="https://tanstack.com/assets/splash-light-CHqMsyq8.png" width="48" height="48" alt="TanStack" />
+      <br><strong>TanStack</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://vueuse.org/favicon.svg" width="36" height="36" alt="VueUse" />
-      </a>
-      <br>VueUse
+    <td align="center" width="96">
+      <img src="https://vueuse.org/favicon.svg" width="48" height="48" alt="VueUse" />
+      <br><strong>VueUse</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://react-hook-form.com/images/logo/react-hook-form-logo-only.svg" width="48" height="48" alt="RHF" />
+      <br><strong>RHF</strong>
     </td>
   </tr>
 </table>
 
-> Styling
-
-<table width='100%'>
+#### UI & Styling
+<table>
   <tr>
-   <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://brandeps.com/icon-download/S/Sass-icon-vector-04.svg" width="36" height="36" alt="Sass" />
-      </a>
-      <br>Sass
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind" />
+      <br><strong>Tailwind</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://media.zeemly.com/zeemly/product/material-ui.png" width="36" height="36" alt="Material-UI" />
-      </a>
-      <br>Material UI
+    <td align="center" width="96">
+      <img src="https://simpleicons.org/icons/shadcnui.svg" width="48" height="48" alt="shadcn/ui" />
+      <br><strong>shadcn/ui</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS" />
-      </a>
-      <br>Tailwind
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://simpleicons.org/icons/shadcnui.svg" width="36" height="36" alt="ShadCn UI" />
-      </a>
-      <br>Shadcn/ui
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://github.com/mantinedev.png" width="36" height="36" alt="Mantine" />
-      </a>
-      <br>Mantine
+    <td align="center" width="96">
+      <img src="https://github.com/mantinedev.png" width="48" height="48" alt="Mantine" />
+      <br><strong>Mantine</strong>
     </td>
   </tr>
   <tr>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" width="36" height="36" alt="Ant Design" />
-      </a>
-      <br>Ant Design
+    <td align="center" width="96">
+      <img src="https://media.zeemly.com/zeemly/product/material-ui.png" width="48" height="48" alt="MUI" />
+      <br><strong>MUI</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://cdn.worldvectorlogo.com/logos/bootstrap-4.svg" width="36" height="36" alt="Bootstrap" />
-      </a>
-      <br>Bootstrap
+    <td align="center" width="96">
+      <img src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" width="48" height="48" alt="Ant Design" />
+      <br><strong>Ant Design</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://brandeps.com/icon-download/S/Sass-icon-vector-04.svg" width="48" height="48" alt="Sass" />
+      <br><strong>Sass</strong>
     </td>
   </tr>
 </table>
 
-> Code Quality
+</td>
+<td width="50%" valign="top">
 
-<table width='100%'>
+### ⚙️ Backend Development
+
+#### Runtime & Frameworks
+<table>
   <tr>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://brandeps.com/icon-download/E/Eslint-icon-vector-02.svg" width="36" height="36" alt="ESLint" />
-      </a>
-      <br>ESLint
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="48" height="48" alt="Go" />
+      <br><strong>Go</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://brandeps.com/icon-download/P/Prettier-icon-vector-02.svg" width="36" height="36" alt="Prettier" />
-      </a>
-      <br>Prettier
+    <td align="center" width="96">
+      <img src="https://brandeps.com/icon-download/N/Nodejs-icon-vector-02.svg" width="48" height="48" alt="Node.js" />
+      <br><strong>Node.js</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://brandeps.com/logo-download/S/Stylelint-logo-vector-01.svg" width="36" height="36" alt="Prettier" />
-      </a>
-      <br>Stylelint
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="48" height="48" alt="Express" />
+      <br><strong>Express</strong>
     </td>
   </tr>
 </table>
 
-> Build Tools & Monorepo
-
-<table width='100%'>
+#### Databases
+<table>
   <tr>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://vitejs.dev/logo.svg" width="36" height="36" alt="Vite" />
-      </a>
-      <br>Vite
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL" />
+      <br><strong>PostgreSQL</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://brandeps.com/icon-download/W/Webpack-icon-vector-02.svg" width="36" height="36" alt="Webpack" />
-      </a>
-      <br>Webpack
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="MongoDB" />
+      <br><strong>MongoDB</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://turbo.build/images/docs/repo/repo-hero-logo-dark.svg" width="36" height="36" alt="Turborepo" />
-      </a>
-      <br>Turborepo
+    <td align="center" width="96">
+      <img src="https://brandeps.com/logo-download/F/Firebase-logo-vector-02.svg" width="48" height="48" alt="Firebase" />
+      <br><strong>Firebase</strong>
     </td>
   </tr>
 </table>
 
-> Backend
-
-<table width='100%'>
+#### API & Communication
+<table>
   <tr>
-   <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://brandeps.com/icon-download/N/Nodejs-icon-vector-02.svg" width="36" height="36" alt="Node.js" />
-      </a>
-      <br>Node JS
+    <td align="center" width="96">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/GraphQL_Logo.svg/2048px-GraphQL_Logo.svg.png" width="48" height="48" alt="GraphQL" />
+      <br><strong>GraphQL</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/6910f0503efdd315c8f9b858234310c06e04d9c0/icons/express/express-original.svg" width="36" height="36" alt="Express" />
-      </a>
-      <br>Express
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg" width="48" height="48" alt="Socket.IO" />
+      <br><strong>Socket.IO</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg" width="36" height="36" alt="MongoDB" />
-      </a>
-      <br>MongoDB
-    </td>
-  <td align="center" width="110" height="90"> 
-      <a href="#tech-stack" >
-        <img src="https://brandeps.com/logo-download/F/Firebase-logo-vector-02.svg" width="36" height="36" alt="Firebase" />
-      </a>
-      <br>Firebase
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/postgresql/postgresql-original.svg" width="36" height="36" alt="PostgreSQL" />
-      </a>
-      <br>PostgreSQL
-    </td>
-      </tr>
-</table>
-
-> DevOps & CI/CD
-
-<table width='100%'>
-  <tr>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain-wordmark.svg" width="36" height="36" alt="Docker" />
-      </a>
-      <br>Docker
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" width="36" height="36" alt="Jenkins" />
-      </a>
-      <br>Jenkins
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="36" height="36" alt="GitHub Actions" />
-      </a>
-      <br>GitHub Actions
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" width="36" height="36" alt="Grafana" />
-      </a>
-      <br>Grafana
+    <td align="center" width="96">
+      <img src="https://brandeps.com/logo-download/A/Apollo-GraphQL-logo-vector-01.svg" width="48" height="48" alt="Apollo" />
+      <br><strong>Apollo</strong>
     </td>
   </tr>
 </table>
 
-> Management Project
+</td>
+  </tr>
+</table>
 
-<table width='100%'>
+---
+
+### 🧪 Testing & Quality Assurance
+
+<table width="100%">
   <tr>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://cdn.worldvectorlogo.com/logos/jira-1.svg" width="36" height="36" alt="Jira" />
-      </a>
-      <br>Jira
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg" width="48" height="48" alt="Vitest" />
+      <br><strong>Vitest</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://avatars.githubusercontent.com/u/15629114?s=200&v=4" width="36" height="36" alt="Confluence" />
-      </a>
-      <br>Confluence
+    <td align="center" width="96">
+      <img src="https://brandeps.com/icon-download/J/Jest-icon-vector-02.svg" width="48" height="48" alt="Jest" />
+      <br><strong>Jest</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://playwright.dev/img/playwright-logo.svg" width="48" height="48" alt="Playwright" />
+      <br><strong>Playwright</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://brandeps.com/icon-download/C/Cypress-icon-vector-01.svg" width="48" height="48" alt="Cypress" />
+      <br><strong>Cypress</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://brandeps.com/icon-download/S/Storybook-icon-vector-02.svg" width="48" height="48" alt="Storybook" />
+      <br><strong>Storybook</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://brandeps.com/icon-download/E/Eslint-icon-vector-02.svg" width="48" height="48" alt="ESLint" />
+      <br><strong>ESLint</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://brandeps.com/icon-download/P/Prettier-icon-vector-02.svg" width="48" height="48" alt="Prettier" />
+      <br><strong>Prettier</strong>
     </td>
   </tr>
 </table>
 
-> Others
+---
 
-<table width='100%'>
+### 🔧 DevOps & Infrastructure
+
+<table width="100%">
   <tr>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-        <img src="https://github.com/devicons/devicon/blob/master/icons/meteor/meteor-original.svg" width="36" height="36" alt="Meteor.js" />
-      </a>
-      <br>Meteor JS
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg" width="48" height="48" alt="Docker" />
+      <br><strong>Docker</strong>
     </td>
-    <td align="center" width="110" height="90">
-      <a href="#tech-stack">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" width="36" height="36" alt="jQuery"/>
-      </a>
-      <br>jQuery
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" width="48" height="48" alt="Jenkins" />
+      <br><strong>Jenkins</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="48" height="48" alt="GitHub Actions" />
+      <br><strong>GH Actions</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" width="48" height="48" alt="Grafana" />
+      <br><strong>Grafana</strong>
     </td>
   </tr>
 </table>
+
+---
+
+### 🛠️ Build Tools & Monorepo
+
+<table width="100%">
+  <tr>
+    <td align="center" width="96">
+      <img src="https://vitejs.dev/logo.svg" width="48" height="48" alt="Vite" />
+      <br><strong>Vite</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://brandeps.com/icon-download/W/Webpack-icon-vector-02.svg" width="48" height="48" alt="Webpack" />
+      <br><strong>Webpack</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://turbo.build/images/docs/repo/repo-hero-logo-dark.svg" width="48" height="48" alt="Turborepo" />
+      <br><strong>Turborepo</strong>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📋 Project Management
+
+<table width="100%">
+  <tr>
+    <td align="center" width="96">
+      <img src="https://cdn.worldvectorlogo.com/logos/jira-1.svg" width="48" height="48" alt="Jira" />
+      <br><strong>Jira</strong>
+    </td>
+    <td align="center" width="96">
+      <img src="https://avatars.githubusercontent.com/u/15629114?s=200&v=4" width="48" height="48" alt="Confluence" />
+      <br><strong>Confluence</strong>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📈 Recent Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ortima&theme=radical&no-frame=false&no-bg=false&margin-w=4&row=1" alt="GitHub Trophies" />
+</div>
+
+---
+
+## 📫 Let's Connect
+
+<div align="center">
+  
+  **Open to interesting projects and collaboration opportunities!**
+  
+  Feel free to reach out if you want to discuss tech, collaborate on projects, or just chat!
+  
+  <p>
+    <a href="https://linkedin.com/in/yourprofile">
+      <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-blue?style=for-the-badge&logo=linkedin" />
+    </a>
+    <a href="mailto:your.email@example.com">
+      <img src="https://img.shields.io/badge/Email-Drop_a_Line-red?style=for-the-badge&logo=gmail" />
+    </a>
+  </p>
+  
+</div>
+
+---
+
+<div align="center">
+  
+  ### 💭 Dev Quote
+  
+  ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+  
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=ortima&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  </p>
+  
+</div>
+
+---
+
+<div align="center">
+  <sub>Built with ❤️ by Timur</sub>
+</div>
