@@ -1,6 +1,6 @@
-<h1 align="left">Hi there 👋, my name is Timur</h1>
-<h3 align="left">I'm software engineer</h3>
-<h4 align="left">Currently, I'm focusing on studying algorithms, data structures and design patterns</h3>
+<!-- <h1 align="left">Hi there 👋, my name is Timur</h1> -->
+<!-- <h3 align="left">I'm software engineer</h3> -->
+<!-- <h4 align="left">Currently, I'm focusing on studying algorithms, data structures and design patterns</h3> -->
 <!-- <img src="https://www.codewars.com/users/ortima/badges/large" /> -->
 
 <!-- ![LeetCode Stats](https://leetcard.jacoblin.cool/ortima?theme=dark&font=JetBrains%20Mono) -->
