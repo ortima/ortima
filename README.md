@@ -5,7 +5,7 @@
 
 <!-- ![LeetCode Stats](https://leetcard.jacoblin.cool/ortima?theme=dark&font=JetBrains%20Mono) -->
 
-<a href="https://app.daily.dev/ortima"><img src="https://api.daily.dev/devcards/v2/AMgekmpvnfUWhAuwgqlWH.png?type=default&r=vfm" width="356" alt="Timur's Dev Card"/></a>
+<a href="https://app.daily.dev/ortima"><img src="https://api.daily.dev/devcards/v2/AMgekmpvnfUWhAuwgqlWH.png?type=wide&r=vfm" width="652" alt="Timur's Dev Card"/></a>
 <h2 align="left" id="tech-stack">🔥 Tech stack</h2>
 
 > General
